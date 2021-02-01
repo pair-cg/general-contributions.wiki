@@ -41,7 +41,7 @@ Actions + 3rd party stakeholders should not be jumbled.
 
 
 ## Tips on formatting:
-We highly recommend you give our formatting documentation a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
+We highly recommend you give our [formatting guide](https://github.com/pair-cg/general-contributions/wiki/Formatting-Guide) a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
 
 
 # Example:
