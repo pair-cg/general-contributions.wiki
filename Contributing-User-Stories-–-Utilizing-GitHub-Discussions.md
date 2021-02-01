@@ -28,7 +28,11 @@ _The literal things you need to do to begin contributing:_
 6. Read other user stories (and mark the ones you've read with the :eyes: emoji).
 7. Respond to user stories if you have an opinion or question. (Please follow our community guidelines and be respectful.)
 
+## Recommended Tips
+_How to be successful when creating things._
 
+## Tips on formatting:
+We highly recommend you give our formatting documentation a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
 
 Details which we need
 * Who you are
