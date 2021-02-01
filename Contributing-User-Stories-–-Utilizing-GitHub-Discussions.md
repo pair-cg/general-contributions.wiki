@@ -10,7 +10,18 @@ For our purposes, a _**user story**_ is comprised of the following:
 For examples and more detailed documentation of how PAIR-CG will be utilizing user stories, give [What is a "User Story"](https://github.com/pair-cg/general-contributions/wiki/What-is-a-%22User-Story%22) a read.
 
 
-# Here's how you'll actually contribute:
+# Here's how to contribute:
+We (the steering committee) have chosen _github discussions_ as the platform with which to contribute users stories. We decided on this platform to make the process of contributing content as easy as possible, without expensing the work required by our technical committee.
+
+## Lifecycle of a contribution
+Our intention that a user story begins as a post on one of our discussion boards. Conversation then follows between our members to help shape and clarify the content of that user story. That content is then reviewed by our admin team to ensure it has all the required content for technical execution. Finally, upon approval, the content is then extracted and stored in a structured form.
+
+The final product of all of this is a coherent and informed set of requirements for PAIR-CG's technical schema.
+
+## How to:
+Step 1: Make a github account and join the PAIR-CG organization
+Step 2: Join discussions
+
 _Here's how we'll be contributing "user stories."_
 
 Details which we need
