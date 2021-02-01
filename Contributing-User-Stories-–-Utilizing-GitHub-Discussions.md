@@ -31,20 +31,25 @@ _The literal things you need to do to begin contributing:_
 ## Recommended Tips
 _How to be successful when creating things._
 
-## Tips on formatting:
-We highly recommend you give our formatting documentation a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
-
 Details which we need
 * Who you are
 * What is your need
 * Actions taken to achieve these goals
 * potential outcomes
 
-
 Actions + 3rd party stakeholders should not be jumbled.
 
-Here's an example:
-* Executive Director
 
+## Tips on formatting:
+We highly recommend you give our formatting documentation a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
+
+
+# Example:
+_Video of someone adding a user story._
+
+
+# FAQs:
+## Why not use excel?
+Excel doesn't allow threaded conversations. Nor does it allow linking of external content. 
 
 Problem faced with previous method (excel sheet), actions and outcomes are very different.
