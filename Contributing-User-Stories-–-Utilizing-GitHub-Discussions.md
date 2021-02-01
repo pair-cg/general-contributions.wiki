@@ -19,8 +19,8 @@ Our intention that a user story begins as a post on one of our discussion boards
 The final product of all of this is a coherent and informed set of requirements for PAIR-CG's technical schema.
 
 ## How to:
-Step 1: Make a github account and join the PAIR-CG organization
-Step 2: Join discussions
+1. Step 1: Make a github account and join the PAIR-CG organization
+2. Step 2: Join discussions
 
 _Here's how we'll be contributing "user stories."_
 
