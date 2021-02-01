@@ -19,10 +19,16 @@ Our intention that a user story begins as a post on one of our discussion boards
 The final product of all of this is a coherent and informed set of requirements for PAIR-CG's technical schema.
 
 ## How to:
-1. Step 1: Make a github account and join the PAIR-CG organization
-2. Step 2: Join discussions
+_The literal things you need to do to begin contributing:_
+1. Make a github account and join the PAIR-CG organization
+2. Join the appropriate discussion – as of 2/1/2021, the appropriate discussion [User Stories (February)](https://github.com/pair-cg/general-contributions/discussions/6)
+3. Create a user story as a post (technically, it's a "comment" – by this, we mean a comment to the main thread).
+4. Respond to comments by admins and other users regarding content of your user story.
+5. Update/modify your user as needed to keep your content up to date.
+6. Read other user stories (and mark the ones you've read with the :eyes: emoji).
+7. Respond to user stories if you have an opinion or question. (Please follow our community guidelines and be respectful.)
 
-_Here's how we'll be contributing "user stories."_
+
 
 Details which we need
 * Who you are
