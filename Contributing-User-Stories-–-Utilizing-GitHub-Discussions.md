@@ -1,14 +1,11 @@
 # What is a User Story?
-A _**User Story**_ is comprised of the following:
-1. **An entity**
-  <br>Ex: artists, audiences, institutions
-2. **That entity's needs**
-  <br>Ex: Easier to find a show
-3. **Actions they could take to fulfill these needs**
-  <br>Ex: Expose information about show to search engines
-4. **Potential stakeholders involved** _(Bonus)_
-  <br>Ex: Audience members, search engines
+A _**user story**_ is an informal, general explanation of a software feature written from the perspective of the end user or customer. _(For further detail, [read the docs from Atlassian](https://www.atlassian.com/agile/project-management/user-stories).)_
 
+For our purposes, a _**user story**_ is comprised of the following:
+1. **An entity**
+2. **That entity's needs**
+3. **Actions they could take to fulfill these needs**
+4. **Potential stakeholders involved** _(Bonus)_
 
 Problem faced with previous method (excel sheet), actions and outcomes are very different.
 
