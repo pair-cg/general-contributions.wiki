@@ -9,4 +9,4 @@ Welcome to the general-contributions wiki!
 * [Video Tutorials for Contributing User Stories](https://github.com/pair-cg/general-contributions/wiki/PAIR-CG-Github-Video-Tutorials)
 
 # How to Guides:
-* [Formatting Guide](https://github.com/pair-cg/general-contributions/wiki/Formatting-Guide)
+* [Formatting Guide](https://github.com/pair-cg/general-contributions/wiki/Formatting-Guide) _(placeholder for now)_
