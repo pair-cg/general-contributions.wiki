@@ -1,0 +1,42 @@
+# User Story Template
+_When creating a user story in a discussion, be sure to include the following:_
+> _We suggest copying and pasting this document onto your post and filling in with correct info._
+
+## 1. Need: What is your need?
+Explanation placeholder.
+>_E.g. get people to “attend” [synchronous (on site(in person) / off site (remote) / virtual) / asynchronous)  performance / experience_
+
+## 2. Action: What is an action that can be taken towards fulfilling that need?
+Explanation placeholder.
+> _E.g. my arts organization informs potential audience members about an upcoming online performance / experience on our website as well as on social media_
+
+## 3. Desired Outcome: What is the desired outcome?
+Explanation placeholder.
+> _E.g. search engines recommend my organization’s event to the appropriate audiences →  target audiences are reached_
+
+## 4. Perspective: From what perspective is this user story coming from?
+
+Is this User Story from the perspective of an Information Creator or Information Producer?
+
+## 5. Stakeholder Group: which stakeholder group most closely fits the perspective of this User Story?
+
+### Here are some possible stakeholders:
+* ARTISTIC CREATOR - an individual involved in making an artistic experience.
+* ARTISTIC ORGANIZATION - an entity that creates, exhibits, and/or performs artistic experiences in the fine, performing, applied or literary arts.
+* ARCHIVIST - an entity involved in documenting or preserving artifacts related to artistic experiences.
+* AUDIENCE MEMBER - an individual who attends an artistic experience.
+* RESEARCHER - a person who carries out academic or scientific research. 
+* FUNDER - an entity that funds an artistic experience.
+* VENUE SPACE PROVIDER - an entity that has space available for use 
+* CRITIC / REVIEWER / JOURNALIST - an entity that publishes information or feedback to the public about an artistic experience.
+* OTHER [please describe]...
+
+> Additional notes: [Feel free to fully describe any further details here about the challenge, need and desired outcome] (edited)
+
+---
+
+* Name of contributor
+* User Story:
+  *  What are your informational needs and desires as a potential audience member, or as a member of the arts community?
+
+ 
