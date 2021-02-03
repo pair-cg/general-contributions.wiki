@@ -15,8 +15,11 @@ Explanation placeholder.
 > _E.g. search engines recommend my organization’s event to the appropriate audiences →  target audiences are reached_
 
 ## 4. Perspective: From what perspective is this user story coming from?
+Who is this user story about? If you are writing about yourself, who are you?
+> _E.g. As an "arts organization, I want to make it easier for shows to make money." Here, the perspective is an `arts organization`._
+> <br><br>
+> _Other examples can be `artistic director`, `audience member`, `academic archivist`._
 
-Is this User Story from the perspective of an Information Creator or Information Producer?
 
 ## 5. Stakeholder Group: which stakeholder group most closely fits the perspective of this User Story?
 
