@@ -20,6 +20,7 @@ The final product of all of this is a coherent and informed set of requirements 
 
 ## How to:
 _The literal things you need to do to begin contributing:_
+>_**Video tutorials** are available for the following steps [here](https://github.com/pair-cg/general-contributions/wiki/PAIR-CG-Github-Video-Tutorials)._
 1. Make a github account 
 2. Ask to join the PAIR-CG organization (send your username to birk.weiberg@sapa.swiss)
 3. Join the appropriate discussion – as of 2/1/2021, the appropriate discussion [User Stories (February)](https://github.com/pair-cg/general-contributions/discussions/6)
