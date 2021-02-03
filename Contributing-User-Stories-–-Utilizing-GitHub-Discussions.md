@@ -22,12 +22,12 @@ The final product of all of this is a coherent and informed set of requirements 
 _The literal things you need to do to begin contributing:_
 1. Make a github account 
 2. Ask to join the PAIR-CG organization (send an email to birk.weiberg@sapa.swiss)
-2. Join the appropriate discussion – as of 2/1/2021, the appropriate discussion [User Stories (February)](https://github.com/pair-cg/general-contributions/discussions/6)
-3. Create a user story as a post (technically, it's a "comment" – by this, we mean a comment to the main thread).
-4. Respond to comments by admins and other users regarding content of your user story.
-5. Update/modify your user as needed to keep your content up to date.
-6. Read other user stories (and mark the ones you've read with the :eyes: emoji).
-7. Respond to user stories if you have an opinion or question. (Please follow our community guidelines and be respectful.)
+3. Join the appropriate discussion – as of 2/1/2021, the appropriate discussion [User Stories (February)](https://github.com/pair-cg/general-contributions/discussions/6)
+4. Create a user story as a post (technically, it's a "comment" – by this, we mean a comment to the main thread).
+5. Respond to comments by admins and other users regarding content of your user story.
+6. Update/modify your user as needed to keep your content up to date.
+7. Read other user stories (and mark the ones you've read with the :eyes: emoji).
+8. Respond to user stories if you have an opinion or question. (Please follow our community guidelines and be respectful.)
 
 ## Recommended Tips
 _How to be successful when creating things._
