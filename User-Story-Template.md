@@ -1,6 +1,6 @@
 # User Story Template
 _When creating a user story in a discussion, be sure to include the following:_
-> _We suggest copying and pasting this document onto your post and filling in with correct info._
+> _We suggest copying and pasting [THIS SAMPLE DISCUSSION POST](#8) and filling in your info._
 
 ## 1. Need: What is your need?
 Explanation placeholder.
