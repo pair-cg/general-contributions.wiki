@@ -1,4 +1,4 @@
-# User Story Template
+# User Story Guide
 _When creating a user story in a discussion, be sure to include the following:_
 > _We suggest copying and pasting [THIS SAMPLE DISCUSSION POST](#8) and filling in your info._
 
