@@ -34,7 +34,7 @@ Who is this user story about? If you are writing about yourself, who are you?
 * CRITIC / REVIEWER / JOURNALIST - an entity that publishes information or feedback to the public about an artistic experience.
 * OTHER [please describe]...
 
-> Additional notes: [Feel free to fully describe any further details here about the challenge, need and desired outcome] (edited)
+> _Additional notes: [Feel free to fully describe any further details here about the challenge, need and desired outcome]_
 
 ---
 
