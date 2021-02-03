@@ -36,10 +36,6 @@ Who is this user story about? If you are writing about yourself, who are you?
 
 > _Additional notes: [Feel free to fully describe any further details here about the challenge, need and desired outcome]_
 
----
-
-* Name of contributor
-* User Story:
-  *  What are your informational needs and desires as a potential audience member, or as a member of the arts community?
-
- 
+## Additional Stuff:
+* If you're adding a user story based on someone else's experience, be sure to add both who _you are_ and the _person / entity you are describing_.
+* We love information – feel free to add additional information which you feel will help better describe your user story. 
