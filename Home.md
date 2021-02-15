@@ -25,9 +25,9 @@ _Here's more information._
 
 ## Submission instructions: 
 
-#1. Copy the above template Markdown 
-#2. Click on the "discussions" tab in the above navigation bar
-#3. Select "new discussion" in the top right-hand corner of the page
-#4. Name your User Story using the format [Stakeholder Group e.g. Arts Organization] - [Your need]
-#5. Past in the User Story template form above and fill it in
-#6. That's it, you rock. 
+# 1. Copy the above template Markdown 
+# 2. Click on the "discussions" tab in the above navigation bar
+# 3. Select "new discussion" in the top right-hand corner of the page
+# 4. Name your User Story using the format [Stakeholder Group e.g. Arts Organization] - [Your need]
+# 5. Past in the User Story template form above and fill it in
+# 6. That's it, you rock. 
