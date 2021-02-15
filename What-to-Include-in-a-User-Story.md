@@ -1,5 +1,5 @@
 _When creating a user story in a discussion, be sure to include the following:_
-> _We suggest copying and pasting [THIS SAMPLE DISCUSSION POST](#13) and filling in your info._
+> _We suggest copying and pasting and filling in [this sample discussion](https://github.com/pair-cg/general-contributions/discussions/13) with your info._
 
 ## 1. Need: What is your need?
 Explanation placeholder.
