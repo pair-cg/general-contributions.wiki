@@ -1,7 +1,7 @@
 Welcome to the general-contributions wiki!
 
 # USER STORIES
-A user story is a tool used in Agile software development to capture a description of a software feature from the perspective of an end-user. It typically describes the user's perspective, what they need, their actions to achieve it and the desired outcome. A user story helps to create a simplified description of what is required, so that formal USE CASES and REQUIREMENTS can be discovered. 
+A user story is a tool used in Agile software development to capture a description of a software feature from the perspective of an end-user. It typically describes the user's perspective, what they need, their actions to achieve it and the desired outcome. A user story helps to create a simplified description of what is required, so that formal USE CASES and REQUIREMENTS can be built. 
 
 Please submit your USER STORY under the "discussions" tab using the following template: 
 
