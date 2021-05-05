@@ -47,8 +47,13 @@ We highly recommend you give our [formatting guide](https://github.com/pair-cg/g
 
 
 # Example:
-_Video of someone adding a user story._
 
+Here are a few examples of User Stories that have undergone significant development and serve as good references for what we are looking for in terms of contributions:
+
+Performance Educator: post-secondary [#74](https://github.com/pair-cg/general-contributions/discussions/74) 
+Arts Organization - Need potential audience members to be aware of my organization’s upcoming production (Messiah/Complex) 🎶 💜 🎶 [#38](https://github.com/pair-cg/general-contributions/discussions/38)
+Data consumer - Find pictures of certain performances [#54](https://github.com/pair-cg/general-contributions/discussions/54) 
+Touring agent #1 - Gather and publish information about the productions I represent on the touring market [#63](https://github.com/pair-cg/general-contributions/discussions/63) 
 
 # FAQs:
 ## Why not use excel?
