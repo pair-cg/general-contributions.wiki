@@ -16,7 +16,7 @@ We (the steering committee) have chosen _github discussions_ as the platform wit
 ## Lifecycle of a contribution
 Our intention that a user story begins as a post on one of our discussion boards. Conversation then follows between our members to help shape and clarify the content of that user story. That content is then reviewed by our admin team to ensure it has all the required content for technical execution. Finally, upon approval, the content is then extracted and stored in a structured form.
 
-The final product of all of this is a coherent and informed set of requirements for PAIR-CG's technical schema.
+The final product of all of this is a coherent and informed set of requirements for PAIR-CG's information representation standard.
 
 ## How to:
 _The literal things you need to do to begin contributing:_
