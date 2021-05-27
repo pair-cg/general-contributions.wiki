@@ -1,5 +1,5 @@
 # What is a User Story?
-A _**user story**_ is an informal, general explanation of a software feature written from the perspective of the end user or customer. _(For further detail, [read the docs from Atlassian](https://www.atlassian.com/agile/project-management/user-stories).)_
+A _**user story**_ is an informal, general explanation of a software feature written from the perspective of the end user or customer.
 
 For our purposes, a _**user story**_ is comprised of the following:
 1. **An entity**
