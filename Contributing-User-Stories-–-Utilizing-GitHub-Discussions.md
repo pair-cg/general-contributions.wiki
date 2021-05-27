@@ -1,11 +1,5 @@
 # What is a User Story?
-A _**user story**_ is an informal, general explanation of a software feature written from the perspective of the end user or customer.
-
-For our purposes, a _**user story**_ is comprised of the following:
-1. **An entity**
-2. **That entity's needs**
-3. **Actions they could take to fulfill these needs**
-4. **Potential stakeholders involved**
+A _**user story**_ for our purposes, is an informal explanation that details a user's need within the performing-arts, and the actions taken to fullfil that need, written from the perspective of the end user or customer. 
 
 For examples and more detailed documentation of how PAIR-CG will be utilizing user stories, give [What is a "User Story"](https://github.com/pair-cg/general-contributions/wiki/What-is-a-%22User-Story%22) a read.
 
@@ -40,10 +34,8 @@ Details which we need
 
 Actions + 3rd party stakeholders should not be jumbled.
 
-
 ## Tips on formatting:
 We highly recommend you give our [formatting guide](https://github.com/pair-cg/general-contributions/wiki/Formatting-Guide) a read. But the simple takeaway is: use the `preview` feature to see what your text will look like before publishing.
-
 
 # Example:
 
