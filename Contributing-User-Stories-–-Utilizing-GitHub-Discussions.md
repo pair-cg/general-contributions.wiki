@@ -5,10 +5,9 @@ For our purposes, a _**user story**_ is comprised of the following:
 1. **An entity**
 2. **That entity's needs**
 3. **Actions they could take to fulfill these needs**
-4. **Potential stakeholders involved** _(Bonus)_
+4. **Potential stakeholders involved**
 
 For examples and more detailed documentation of how PAIR-CG will be utilizing user stories, give [What is a "User Story"](https://github.com/pair-cg/general-contributions/wiki/What-is-a-%22User-Story%22) a read.
-
 
 # Here's how to contribute:
 We (the steering committee) have chosen _github discussions_ as the platform with which to contribute users stories. We decided on this platform to make the process of contributing content as easy as possible, without expensing the work required by our technical committee.
