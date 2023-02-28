@@ -46,6 +46,18 @@ Here are a few examples of User Stories that have undergone significant developm
 3. Data consumer - Find pictures of certain performances [#54](https://github.com/pair-cg/general-contributions/discussions/54) 
 4. Touring agent #1 - Gather and publish information about the productions I represent on the touring market [#63](https://github.com/pair-cg/general-contributions/discussions/63) 
 
+Pages 8
+
+[Home](https://github.com/pair-cg/general-contributions/wiki)
+[Beyond Words: Harnessing the Power of GPT 3 and New Computational Tools to Revolutionize Information Representation for the Performing Arts](https://github.com/pair-cg/general-contributions/wiki/Beyond-Words:-Harnessing-the-Power-of-GPT-3-and-New-Computational-Tools-to-Revolutionize-Information-Representation-for-the-Performing-Arts)
+[Contributing User Stories – Utilizing GitHub Discussions](https://github.com/pair-cg/general-contributions/wiki/Contributing-User-Stories-%E2%80%93-Utilizing-GitHub-Discussions)
+[Examples of Effective User Stories](https://github.com/pair-cg/general-contributions/wiki/Examples-of-Effective-User-Stories)
+[PAIR CG Github Video Tutorials](https://github.com/pair-cg/general-contributions/wiki/PAIR-CG-Github-Video-Tutorials)
+[Using Computational Tools to Structure Performing Arts Related Information](https://github.com/pair-cg/general-contributions/wiki/Using-Computational-Tools-to-Structure-Performing-Arts-Related-Information)
+[What is a "User Story"](https://github.com/pair-cg/general-contributions/wiki/What-is-a-%22User-Story%22)
+
+[What to Include in a User Story](https://github.com/pair-cg/general-contributions/wiki/What-to-Include-in-a-User-Story)
+
 # FAQs:
 ## Why not use excel?
 Excel doesn't allow threaded conversations. Nor does it allow linking of external content. 
