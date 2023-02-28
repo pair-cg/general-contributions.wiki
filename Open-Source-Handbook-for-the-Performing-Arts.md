@@ -1,3 +1,5 @@
+# Beyond Words: Harnessing the Power of GPT 3 and New Computational Tools to Revolutionize Information Representation for the Performing Arts
+
 # I. Introduction
 ## Purpose and scope of the handbook
 
