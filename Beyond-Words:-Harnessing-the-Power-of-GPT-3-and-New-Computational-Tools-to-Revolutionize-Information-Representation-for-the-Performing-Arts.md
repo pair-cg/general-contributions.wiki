@@ -1,6 +1,4 @@
-Authors: 
-Mariel Marshall 
-Daniela Rosu
+Authors: Mariel Marshall, Daniela Rosu PHD
 
 # I. Introduction
 ## Purpose and scope of the handbook
