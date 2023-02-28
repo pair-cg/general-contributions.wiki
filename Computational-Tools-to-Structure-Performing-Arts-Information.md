@@ -93,6 +93,8 @@ This prompt request will return a script similar to the following:
 }
 </script>
 
+```
+
 ### Step 4: Copy the provided code and test it 
 
 Open the following URL and paste the above code into the left hand panel of this testing site.
@@ -103,7 +105,124 @@ Correct any issues.
 
 Great job, you’ve now validated your structured information and it’s ready to be added to your website.
 
-### Step 5: Paste the code onto your website. See here for more details.
+### Step 5: Paste the code onto your website. 
 
+Structuring Cafe Sarajevo with MiLOPA using GPT-3
 
+Please see the archived listing for bluemouth inc.’s Cafe Sarajevo which is available to access on the Progress Festival website. 
 
+Here we will structure some of the concepts that are not included in Schema.org.
+
+Website URL: [progressfestival.org/programming/cafe-sarajevo](http://progressfestival.org/programming/cafe-sarajevo)
+
+Cafe Sarajevo is a good example of an archived show listing. All of the details, including the house program are available for researchers to access, even after the show has completed. If we look closer, no structuring of the content using schema.org currently exists on the page. 
+
+To add structured information to the site, here’s how we could go about it:
+
+### Step 1: Create an account on GPT-3 [GPT-3](https://chat.openai.com/chat)
+
+### Step 2: Fill out the following information in the provided template
+
+MiLOPA Properties | Your event information
+-- | --
+CONTEXT | https://github.com/pair-cg
+PERFORMANCE_WORK | performance work<br/>The PERFORMANCE_WORK is the conceptual plan for how elements (such as CREATIVE_MATERIAL, TANGIBLE_REALIZATION_ELEMENTs and/or INTANGIBLE_REALIZATION_ELEMENTs) will be executed in front of an audience.
+TITLE | Cafe Sarajevo
+DISCIPLINE | Performance, Theatre, Dance, Music, Podcast, VR
+COMBINATORIAL_MODE | Interdisciplinary
+ARTISTIC_PROCESS_TEAM | "Created and Performed by Mariel Marshall, Peter Musante, Lucy Simic and Stephen O’Connell<br/>Production Manager: Lisa Humber<br/>Stage Manager: Gloria Mok<br/>Creative Technologist: Jacob Niedzwiecki<br/>Lighting Designer: Patrick Lavender"
+CREATIVE_DELIVERY_METHOD | A headset system using RF headphones in combination with a custom iOS application developed by Jacob Niedzwiecki. The headset system allowed audiences to receive 360 video that was cued simultaneously. The CREATIVE_DELIVERY_METHOD of the headset system resulted in a creative innovation for research purposes.
+PHASE | Post-realization
+PERFORMANCE_WORK_SCHEDULE | Thursday Jan. 30, 2020 at 9:00PM <br/>Thursday Jan. 30, 2020 at 9:00PM <br/>Friday Jan. 31 at 9:00PM <br/>Saturday Feb. 1 at 2:00PM <br/>Saturday Feb. 1 at 7:00PM <br/>Sunday Feb. 2 at 2:00PM <br/>Sunday Feb. 2 at 7:00PM
+
+### Step 3: Prompt GPT-3 with the following: 
+
+Prompt: “Please structure the following using a new framework called MiLOPA, provide the code in JSON-LD, and wrap the code in the appropriate script tag <script type="application/ld+json">.” [copy and insert the text from the template in Step 2]
+
+### Step 4: Press enter. This prompt request will return a script similar to the following:
+
+``` 
+<script type="application/ld+json">
+{
+  "@context": "https://github.com/pair-cg",
+  "@type": "PerformanceWork",
+  "name": "Cafe Sarajevo",
+  "discipline": ["Performance", "Theatre", "Dance", "Music", "Podcast", "VR"],
+  "combinatorialMode": "Interdisciplinary",
+  "artisticProcessTeam": [
+    {
+      "@type": "Person",
+      "name": "Mariel Marshall"
+    },
+    {
+      "@type": "Person",
+      "name": "Peter Musante"
+    },
+    {
+      "@type": "Person",
+      "name": "Lucy Simic"
+    },
+    {
+      "@type": "Person",
+      "name": "Stephen O’Connell"
+    },
+    {
+      "@type": "Person",
+      "name": "Lisa Humber",
+      "jobTitle": "Production Manager"
+    },
+    {
+      "@type": "Person",
+      "name": "Gloria Mok",
+      "jobTitle": "Stage Manager"
+    },
+    {
+      "@type": "Person",
+      "name": "Jacob Niedzwiecki",
+      "jobTitle": "Creative Technologist"
+    },
+    {
+      "@type": "Person",
+      "name": "Patrick Lavender",
+      "jobTitle": "Lighting Designer"
+    }
+  ],
+  "performanceRealization": {
+    "@type": "PerformanceRealization",
+    "creativeDeliveryMethod": {
+      "@type": "CreativeDeliveryMethod",
+      "name": "Headset System",
+      "description": "A headset system using RF headphones in combination with a custom iOS application developed by Jacob Niedzwiecki. The headset system allowed audiences to receive 360 video that was cued simultaneously. The CREATIVE_DELIVERY_METHOD of the headset system resulted in a creative innovation for research purposes."
+    },
+    "performanceSchedule": [
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-01-30T21:00:00-08:00"
+      },
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-01-31T21:00:00-08:00"
+      },
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-02-01T14:00:00-08:00"
+      },
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-02-01T19:00:00-08:00"
+      },
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-02-02T14:00:00-08:00"
+      },
+      {
+        "@type": "ScheduledSession",
+        "startDate": "2020-02-02T19:00:00-08:00"
+      }
+    ]
+  },
+  "phase": "Post-realization"
+}
+</script>
+
+```
