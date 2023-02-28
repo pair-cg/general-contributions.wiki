@@ -95,7 +95,7 @@ This prompt request will return a script similar to the following:
 
 ```
 
-### Step 4: Copy the provided code and test it 
+### Step 5: Copy the provided code and test it 
 
 Open the following URL and paste the above code into the left hand panel of this testing site.
 
@@ -105,19 +105,16 @@ Correct any issues.
 
 Great job, you’ve now validated your structured information and it’s ready to be added to your website.
 
-### Step 5: Paste the code onto your website. 
+### Step 6: Paste the code onto your website. 
 
-Structuring Cafe Sarajevo with MiLOPA using GPT-3
 
-Please see the archived listing for bluemouth inc.’s Cafe Sarajevo which is available to access on the Progress Festival website. 
+#Structuring Cafe Sarajevo with MiLOPA using GPT-3
 
 Here we will structure some of the concepts that are not included in Schema.org.
 
 Website URL: [progressfestival.org/programming/cafe-sarajevo](http://progressfestival.org/programming/cafe-sarajevo)
 
-Cafe Sarajevo is a good example of an archived show listing. All of the details, including the house program are available for researchers to access, even after the show has completed. If we look closer, no structuring of the content using schema.org currently exists on the page. 
-
-To add structured information to the site, here’s how we could go about it:
+To add additional structured information please follow the following steps:
 
 ### Step 1: Create an account on GPT-3 [GPT-3](https://chat.openai.com/chat)
 
@@ -135,9 +132,9 @@ CREATIVE_DELIVERY_METHOD | A headset system using RF headphones in combination w
 PHASE | Post-realization
 PERFORMANCE_WORK_SCHEDULE | Thursday Jan. 30, 2020 at 9:00PM <br/>Thursday Jan. 30, 2020 at 9:00PM <br/>Friday Jan. 31 at 9:00PM <br/>Saturday Feb. 1 at 2:00PM <br/>Saturday Feb. 1 at 7:00PM <br/>Sunday Feb. 2 at 2:00PM <br/>Sunday Feb. 2 at 7:00PM
 
-### Step 3: Prompt GPT-3 with the following: 
+### Step 3: Prompt GPT-3 
 
-Prompt: “Please structure the following using a new framework called MiLOPA, provide the code in JSON-LD, and wrap the code in the appropriate script tag <script type="application/ld+json">.” [copy and insert the text from the template in Step 2]
+Prompt GPT-3 with the following (copy and past directly into the chat window): “Please structure the following using a new framework called MiLOPA, provide the code in JSON-LD, and wrap the code in the appropriate script tag <script type="application/ld+json">.” [copy and insert the text from the template in Step 2]
 
 ### Step 4: Press enter. This prompt request will return a script similar to the following:
 
@@ -226,3 +223,43 @@ Prompt: “Please structure the following using a new framework called MiLOPA, p
 </script>
 
 ```
+
+### Step 5: Paste the code onto your website. 
+
+# Adding structured content to your website or application
+
+## Wordpress: 
+
+Here are the general steps to add JSON-LD code to your WordPress site:
+1. Open your WordPress dashboard and navigate to the page or post where you want to add the JSON-LD code.
+1. Switch the editor from the Visual Editor to the Text Editor.
+1. Paste the JSON-LD code into the text editor where you want it to appear on the page or post.
+1. Save your changes and publish your page or post.
+1. Verify that the JSON-LD code is correctly implemented by using a structured data testing tool such as Google's Structured Data Testing Tool or the Structured Data Testing Tool from Schema.org.
+1. Note: You can also use a plugin. If you are using a plugin to manage your structured data, you may need to follow the specific instructions for that plugin. Some plugins provide a specific field for adding JSON-LD code, while others may require you to add the code directly to the page or post as described above.
+
+## Squarespace
+
+For a more detailed tutorials, please visit: [How to Add Schema Markup to a Squarespace Site](Site https://www.squarespaceexpert.com/news/how-add-schema-markup-squarespace-site)
+
+Note you will need a paid version of Squarespace which has code injection capabilities for this tutorial.
+
+To add the generated JSON-LD code to a Squarespace website, follow these steps:
+1. Login to your Squarespace account and go to the page where you want to add the JSON-LD code.
+1. Click on the "Edit" button to enter the page editing mode.
+1. Click on the "Settings" icon at the top left corner of the page and select "Advanced" from the dropdown menu.
+1. Click on "Code Injection" from the "Advanced" menu.
+1. Paste the generated JSON-LD code into the "Header" section of the "Code Injection" panel
+1. Select ‘Mode’ HTML from the dropdown menu.
+1. Make sure to turn OFF the “display source code toggle” as you don’t want the code visible on the page.
+1. Click on "Save" to save the changes and then click on "Done" to exit the editing mode.
+1. Test using a validator.
+
+# Other methods of marking up your event information for free include:
+
+Schema Markup Generator: https://technicalseo.com/tools/schema-markup-generator/
+
+
+
+
+
