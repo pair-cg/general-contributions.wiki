@@ -4,7 +4,7 @@ A user story is a tool used in Agile software development to capture a descripti
 * [Getting Started with Contributing User Stories](https://github.com/pair-cg/general-contributions/wiki/Contributing-User-Stories-%E2%80%93-Utilizing-GitHub-Discussions)
 * [What to Include in a User Story](https://github.com/pair-cg/general-contributions/wiki/What-to-Include-in-a-User-Story)
  
-Video Tutorials:
+## Video Tutorials:
 * [Video Tutorials for Contributing User Stories](https://github.com/pair-cg/general-contributions/wiki/PAIR-CG-Github-Video-Tutorials)
 
 Here are a few examples of User Stories that have undergone significant development and serve as good references for what we are looking for in terms of contributions:
