@@ -78,7 +78,7 @@ For example, in the arts sector, an ontology might be used to define standard te
 
 Overall, structuring data through formal representational frameworks such as ontologies can provide a more comprehensive and sophisticated approach to data collection and analysis, enabling greater insights and opportunities for innovation within the arts sector.
 
-##Why is structured information necessary? Can't language models just use the text from my website, without structuring it?
+## Why is structured information necessary? Can't language models just use the text from my website, without structuring it?
 
 While unstructured text information can still be useful in some cases, structured information is often necessary because it allows for more efficient processing, analysis, and storage of information.
 
@@ -88,7 +88,7 @@ Unstructured text information, on the other hand, can be more difficult to proce
 
 In summary, structured information is often necessary because it allows for more efficient processing, analysis, and storage of information. Structured information also makes it easier to extract and use relevant information for specific purposes, such as recommending performing arts events to audiences.
 
-##Existing Representational Frameworks
+## Existing Representational Frameworks
 The best representational frameworks to use for structuring event information are those that are supported by search engines and other applications. The most widely used framework for representing event information is Schema.org, which provides a set of types and properties for describing events, venues, performers, and related information.
 
 Schema.org is supported by all major search engines, including Google, Bing, Yahoo, and Yandex, as well as by other applications and services that rely on structured data. This means that by using Schema.org markup to structure event information, organizations can improve the visibility and discoverability of their events across multiple platforms.
@@ -126,20 +126,15 @@ Representing complex relationships:
 Many performing arts organizations have rich historical data about past productions, performers, critical reviews and venues. Schema.org does not currently provide a standardized way to represent historical data, making it difficult to integrate this information with current data and provide a comprehensive view of the organization's history
 
 9. Creative Rights
-While Schema.org provides a rich vocabulary for describing events and related entities, there are indeed some gaps when it comes to representing Creative Rights, particularly around the areas of royalties and licensing.
-One potential gap is the absence of specific properties to represent the terms of licensing agreements, such as the duration of the license, the permitted uses of the work, and the royalties or fees paid to the copyright holder. While some of this information can be conveyed using the "offers" and "price" properties, there is no dedicated property for representing the terms of a license agreement.
-Another gap is the absence of a property to represent the rights of attribution and integrity, which are important components of many Creative Rights regimes. While the "copyrightHolder" property can be used to identify the individual or organization that holds the copyright for a work, there is no property to represent the author or creator of the work, or to indicate whether the work can be modified or adapted without the author's consent.
-
-Finally, there is a lack of specific properties to represent the different types of royalties that may be associated with a work, such as mechanical royalties, performance royalties, and synchronization royalties. While some of this information may be conveyed through the "price" or "offers" properties, there is no dedicated property to represent the different types of royalties and their associated terms.
-Overall, while Schema.org provides a strong foundation for representing Creative Rights in the context of events and related entities, there is room for further development and refinement of the vocabulary to more fully capture the complexities of Creative Rights regimes.
+Some gaps exist when it comes to representing Creative Rights, particularly around the areas of royalties and licensing. One potential gap is the absence of specific properties to represent the terms of licensing agreements, such as the duration of the license, the permitted uses of the work, and the royalties or fees paid to the copyright holder. While some of this information can be conveyed using the "offers" and "price" properties, there is no dedicated property for representing the terms of a license agreement.
+Another gap is the absence of a property to represent the rights of attribution and integrity, which are important components of many Creative Rights regimes. There is also a lack of specific properties to represent the different types of royalties that may be associated with a work, such as mechanical royalties, performance royalties, and synchronization royalties. 
 
 10. Representing non-textual data: 
-
 Performing arts productions often include non-textual data, such as images, audio, and video. While Schema.org provides some support for these types of data, there are still limitations in its coverage, particularly when it comes to representing complex relationships between different types of media.
 Overall, while Schema.org provides a useful framework for representing performing arts information, there is still a need for more specific and detailed properties and types to fully capture the nuances and complexities of performing arts productions. 
 To address these gaps, the Performing Arts Information Representation Community Group (PAIR-CG) was formed through the W3C. The group has worked to develop an initial information representation framework called MiLOPA which represents complex concepts in the performing arts domain, and which provides a mid-level framework for future work to build upon.
 
-## Rationale for developing a new representational framework
+# Rationale for developing a new representational framework
 
 MiLOPA (Mid-Level Ontology for the Performing Arts) is a proposed framework for representing information about live performing arts. The need for such a framework arises from the fact that existing standards and systems are not fully equipped to handle the complexity and diversity of information in the performing arts domain.
 
@@ -162,15 +157,17 @@ The intent of this framework is not to introduce a tool to enforce rigid linguis
 
 For example, in the performing arts, people often use the word ‘production’ with various meanings, and it can be a loaded term. Take for example: 
 
-“Did you see that amazing production of Controlled Damage by Andrea Scott?”
-What production elements (costumes, set, props) did you like most?
+_Did you see that amazing production of Controlled Damage by Andrea Scott?_
+_What production elements (costumes, set, props) did you like most?_
 
-The word production requires disambiguation in these two instances. Rather than using a different word in each case, MiLOPA has two different classes that can be used to disambiguate the two meanings. Using MiLOPA to achieve this, the two usages could be clarified like so:
+The word _production_ requires disambiguation in these two instances. Rather than using a different word in each case, MiLOPA has two different classes that can be used to disambiguate the two meanings. Using MiLOPA to achieve this, the two usages could be clarified like so:
 
 _Did you see that amazing production [pair-cg: PERFORMANCE_WORK] of Controlled Damage by Andrea Scott?”_
 _What production elements [pair-cg TANGIBLE_REALIZATION_ELEMENT] did you like most?_
 
-The MiLOPA ontology is not provided as an extensive resource of terms that can be used for all possible instances. Rather it has been constructed as a selection of mid-level concepts chosen for their potential as a foundation or base that future work can build off of. This is why common concepts such as a show’s ‘title’ or ‘door time’ are not present in this ontology. Instead, this ontology has focused on disambiguating concepts surrounding that which is performed from the performance itself. Entire branches, or nodes as they are called in this work, have been indicated for future development.
+The MiLOPA ontology is not provided as an extensive resource of terms that can be used for all possible instances. Rather it has been constructed as a selection of **mid-level concepts chosen for their potential as a foundation or base that future work can build off of**. 
+
+This is why common concepts such as a show’s ‘door time’ or 'duration' are not present in this ontology. Instead, this ontology has focused on disambiguating higher level concepts in the domain, such as separating that which is performed from the performance itself. Entire branches, or nodes as they are called in this work, have been indicated for future development.
 
 Additionally, there are many contexts for creating an ontology. This ontology was created specifically for the context of sharing information in the performing arts domain. There are many use cases for the sharing of information, such as promoting a show on a website, archiving a show in a repository, or having a show appear in a search engine query. The intent of MiLOPA is to facilitate the management of information, including publishing, storing and retrieval.
 Principles and components of the MiLOPA framework
@@ -187,9 +184,10 @@ The following are the principles and components of the MiLOPA framework:
 * Disambiguating Concepts: MiLOPA focuses on disambiguating concepts surrounding that which is performed from the performance itself.
 * Nodes for Future Development: Entire branches or nodes have been indicated for future development.
 * Information Management: The intent of MiLOPA is to facilitate the management of information, including publishing, storing and retrieval.
-* How the new framework differs from existing frameworks
 
-## The new framework, MiLOPA, differs from existing frameworks in a number of ways:
+## How the new framework differs from existing frameworks
+
+The new framework, MiLOPA, differs from existing frameworks in a number of ways:
 
 * Mid-level granularity: MiLOPA strikes a balance between the high-level and low-level ontologies. It provides a mid-level granularity that makes it easier to describe and compare works of art, while providing a foundational layer for future work to build from. This approach allows the framework to be more flexible and easier to use over time, while still providing enough detail to be useful.
 * Formal structure: MiLOPA is built using the formal structuring mechanisms of the Ontology Web Language (OWL). This provides a standard way to represent and share information, making it easier to use and integrate with other systems.
@@ -202,7 +200,7 @@ The following are the principles and components of the MiLOPA framework:
 
 The technical MiLOPA framework is available for use here: [URL PENDING]
 
-#IV. Implementation and Adoption
+# IV. Implementation and Adoption
 
 Practical considerations for implementing the new framework
 
@@ -216,7 +214,7 @@ MiLOPA is not yet widely adopted, so there is limited support for it at this tim
 
 To address these limitations, events can be marked up using more than one framework. However, it is important to ensure that the markup is properly structured and does not conflict with each other. It is also important to note that using multiple frameworks can increase the complexity of the markup, which may make it more difficult to maintain and update in the future. Therefore, it is recommended to use a single, well-established and widely adopted framework whenever possible, and only use additional frameworks such as MiLOPA as necessary to address specific limitations.
 
-#V. Conclusion
+# V. Conclusion
 
 We hope you found this Open Source Handbook a valuable starting place to explore the future of representational frameworks in the performing arts. By utilizing structured data and metadata, organizations can make their content more discoverable to a wider audience. In addition, the use of computational language models, such as GPT-3, can assist in structuring event information and automating tasks related to event management. 
 
@@ -224,7 +222,7 @@ As the digital landscape continues to evolve, it is essential for performing art
 
 We invite more arts organizations and artists to get involved with these efforts, to ask questions and to challenge the possibilities of information sharing and reuse in the domain.
 
-# VII. Contributors
+# VI. Contributors
 
 Acknowledgements of the individuals and organizations that contributed to the development of this Open Source Handbook.
 
