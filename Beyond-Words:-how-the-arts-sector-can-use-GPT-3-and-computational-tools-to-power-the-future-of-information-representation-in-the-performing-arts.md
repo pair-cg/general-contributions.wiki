@@ -91,7 +91,7 @@ Addressing these ethical considerations will be critical to ensuring that the us
 
 ## How can the arts sector share information with language models in the most effective way?
 
-The best way to share information with language models would be through data collection and sharing. This is because language models rely on large amounts of high-quality data to learn and improve. The arts sector would benefit from considering collecting and organizing data related to performances, audience feedback, scripts, and other relevant information in a structured and consistent manner. Efforts for this are already underway by many organizations, including the Canadian initiative [http://kg.artsdata.ca/](http://kg.artsdata.ca/) http://kg.artsdata.ca/
+The best way to share information with language models would be through data collection and sharing. This is because language models rely on large amounts of high-quality data to learn and improve. The arts sector would benefit from considering collecting and organizing data related to performances, audience feedback, scripts, and other relevant information in a structured and consistent manner. Efforts for this are already underway by many organizations, including the Canadian initiative (http://kg.artsdata.ca/) http://kg.artsdata.ca/
 
 The goal of data structuring is to make the data more usable (or reusable) for specific analysis or application. For example, in the context of a database, data structuring might involve organizing data into tables with clearly defined columns and relationships between the tables. In the context of a spreadsheet, data structuring might involve organizing data into rows and columns with appropriate headers and formatting.
 
