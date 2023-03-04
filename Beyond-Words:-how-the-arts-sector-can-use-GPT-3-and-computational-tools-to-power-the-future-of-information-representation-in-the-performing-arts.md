@@ -25,29 +25,25 @@ Structured data can be added to a web page using an information representation f
 
 By adding structured data to a web page, search engines can more easily identify and categorize the content, which can improve its visibility and discoverability in search results. 
 
-For example, if a performing arts organization adds structured data about an upcoming event, computational language models and other applications like search engines can display rich and dynamic answers to search queries, including the date, time, and location of the event directly in search results. This makes it easier for users to find and engage with the content and is the reason why it is now more than ever for the performing arts sector to adopt robust strategies for structuring our content. 
+For example, if a performing arts organization adds structured data about an upcoming event, computational language models, search engines and other applications can use it to display rich and dynamic answers to search queries, including the date, time, and location of the event. Rather than providing a list of web pages to the user, the application could potentially answer the search query directly in search results or in a chat conversation. The growing demand for this information is the reason why it is more important than ever for the performing arts sector to adopt robust strategies for structuring content and governing it's use. 
 
 Imagine this potential user interaction in the latest version of the search engine Bing, which has been enhanced with a computational language model: 
 
 1. a user asks: "What are the top 3 performances happening in Toronto this weekend?" 
-1. The search engine replies with 3 of the most popularly visited performance events, including music, comedy and theatre.
+1. The search engine replies with 3 of the most popular upcoming performances.
 1. The user refines their search and says "I'm only interested in musical theatre"
 1. The results are adjusted. 
 1. The user says "How will I know if I'll like it?"
-1. The search engine replies with a summary of user and critic reviews for the piece.
+1. The search engine replies with a summary of user and critic reviews for the recommended piece.
 1. The user clicks on the thumbnail image for the show that interests them most and buys a ticket.
 
 ## What are Computational Language Models? 
 
-AI Language models have recently exploded in popularity and usage. In essence, AI language models are computational tools that can be used to answer questions, provide information, generate text, engage in conversations, and perform various language-related tasks. They can be integrated into various applications, such as chatbots, voice assistants, virtual agents, and other natural language processing systems, to enhance their language capabilities and provide a more intuitive and personalized user experience.
+AI Language models have recently exploded in popularity and usage. In essence, they are trained on a large set of text data to provide word predictions. They can be used to answer questions, provide information, generate text, engage in conversations, and perform various language-related tasks. They can also be integrated into various applications, such as chatbots, voice assistants, virtual agents, and other natural language processing systems, to enhance their language capabilities and provide a more intuitive and personalized user experience.
 
-Computations tools such as GPT-3 are also powerful tools for arts organizations in structuring their event information effectively and increasing engagement with their audience. 
+In addition to generating text, they can also be used to write code. Experimentally, we've been exploring how to use GPT-3 as a tool for arts organizations to structure their event information effectively. Included is a case study on this experiment, which was successful in outputting effective structured information for an event. 
 
-For example, a computational tool can be prompted with “Please structure the following event information using Schema.org” and GPT-3 can generate corresponding code that can be reviewed and used on a website. 
-
-In addition to code generation, language models can also be used to automate other tasks related to event management, such as generating event descriptions, scheduling social media posts, or analyzing audience feedback.
-
-However, it is important to note that the current state of the art language models, although incredibly impressive, are not perfect and still require human oversight and intervention to ensure accuracy and consistency. It is also important to carefully consider ethical and legal implications of using language models to automate tasks related to event management.
+These are powerful tools, but it is important to note that the current state of the art language models are closer to a parrot than a human and still require much oversight and intervention to ensure accuracy and consistency. It is also important to carefully consider the ethical and legal implications surrounding their use and impact on the performing arts sector.
 
 ## Well-known computational language models
 
@@ -61,7 +57,9 @@ These models have been widely adopted by researchers, developers, and businesses
 
 ## How do Computational Language Models intersect with the performing arts sector?
 
-This technology is having overwhelming impacts on many aspects of society including the arts and culture sector, both creative and administrative. With all new things, it's important for us as arts and culture workers to ask critical questions about how this technology is being created and it's potential impacts on the sector. For the purposes of this handbook's scope we’ll be dealing with the areas impacting event management, rather than on creation of creative material.
+This technology is having overwhelming impacts on many aspects of society including the arts and culture sector, both creative and administrative. However, for the scope this handbook we’ll only be looking at the the more administrative side of event management. 
+
+It's also important to note that like all new things, it's important for us as to ask critical questions about how this technology is being created and it's potential impacts on the performing arts sector, and on us as artists and arts and culture workers. 
 
 Some areas that computational tools can impact (and which require critical research and thought leadership) include:
 
@@ -76,16 +74,16 @@ Some areas that computational tools can impact (and which require critical resea
 
 These are just a few examples of how language models can impact the performing arts sector. The possibilities are vast, and as language models continue to improve, we can expect to see a variety of innovative applications. 
 
-As advancements in the identified fields progress, the need for structured information that computation tools can train on and consume is more important than ever. Despite the growing need, the performing arts sector has been slower than some other industries to adopt structured data. The performing arts sector has been slower than some other industries to adopt structured data. This is due to significant challenges around the adoption of structured data. Many organizations lack the resources or technical expertise to implement sophisticated data management systems, and there can be resistance to change among staff and stakeholders. In addition, the highly creative and unpredictable nature of the performing arts can make it difficult to apply structured data approaches to some areas such as categorizing genre or creative material.
+As advancements in the identified fields progress, the need for structured information that computation tools can train on and consume is more important than ever. Despite the growing need, the performing arts sector has been slow to adopt structured data (although signs of change are underway). This is likely due to the significant challenges around the adoption of structured data. Many organizations lack the resources or technical expertise to implement sophisticated data management systems, and there can be resistance to change among staff and stakeholders. In addition, the highly creative and unpredictable nature of the performing arts can make it difficult to apply structured data approaches to some areas such as categorizing genre or creative material.
 
-Overall, while there is still much work to be done, the performing arts sector is slowly but surely recognizing the value of structured data and taking steps to adopt it in their operations and it is our hope that new computational tools will provide not just incentives but also the technology to make structuring feasible more broadly.
+Overall, while there is still much work to be done, the performing arts sector is slowly but surely recognizing the value of structured data and taking steps to adopt it in their operations. It is our hope that new computational tools will provide not just incentives but also the simplicity to make structuring information easy and feasible.
 
 
 ## Ethical Considerations
 
-When adopting computational tools such as GPT-3, the arts and culture sector should carefully consider several key ethical considerations. Firstly, would should work to prevent the creation or perpetuation of harmful stereotypes, biases, or discrimination. This may involve careful review of the data used to train the tool and regular monitoring of its outputs. For this to be possible more collaboration with technology developers is needed.
+When adopting computational tools such as GPT-3, the arts and culture sector should carefully consider several key ethical considerations. Firstly, we need to ask how these tools are contributing to the creation or perpetuation of harmful stereotypes, biases, or discrimination and how this can be avoided. This may involve careful review of the data used to train the models and regular monitoring of its outputs. For this to be possible more collaboration with the developers of the technologies is needed.
 
-Secondly, users must ensure that the use of such tools does not undermine the creative agency and autonomy of artists, particularly those who may not have access to or be comfortable using such technology. With this in mind, artists and creatives should play a role in building representational frameworks that these models will depend on, as well as the governance of their development. 
+Secondly, users must ensure that the use of such tools does not undermine the creative agency and autonomy of artists, particularly those who may not have access to or be comfortable using such technology. With this in mind, artists and creatives should play a role in building representational frameworks that centre the artist's voice, and which play a role in their governance and development. 
 
 Finally, users must consider issues of ownership and control over the data used to train the tool and the outputs it generates, particularly in cases where intellectual property rights may be involved. 
 
@@ -93,21 +91,23 @@ Addressing these ethical considerations will be critical to ensuring that the us
 
 ## How can the arts sector share information with language models in the most effective way?
 
-To share information with language models in the most effective way, the arts sector would benefit from focusing it's attention on data collection. This is because language models rely on large amounts of high-quality data to learn and improve. The arts sector should consider collecting and organizing data related to performances, audience feedback, scripts, and other relevant information in a structured and consistent manner. The goal of data structuring is to make the data more usable for specific analysis or application. For example, in the context of a database, data structuring might involve organizing data into tables with clearly defined columns and relationships between the tables. In the context of a spreadsheet, data structuring might involve organizing data into rows and columns with appropriate headers and formatting.
+The best way to share information with language models would be through data collection and sharing. This is because language models rely on large amounts of high-quality data to learn and improve. The arts sector would benefit from considering collecting and organizing data related to performances, audience feedback, scripts, and other relevant information in a structured and consistent manner. Efforts for this are already underway by many organizations, including the Canadian initiative [http://kg.artsdata.ca/](http://kg.artsdata.ca/) http://kg.artsdata.ca/
+
+The goal of data structuring is to make the data more usable (or reusable) for specific analysis or application. For example, in the context of a database, data structuring might involve organizing data into tables with clearly defined columns and relationships between the tables. In the context of a spreadsheet, data structuring might involve organizing data into rows and columns with appropriate headers and formatting.
 
 Structuring data through formal representational frameworks, such as ontologies, can provide additional benefits beyond just making the data more usable for specific analysis or application. Ontologies are formal frameworks for representing knowledge and information in a structured and organized way, and they can help to standardize the terminology and concepts used to describe data. By using ontologies to structure data, it becomes easier to share and integrate data across different systems, and it enables more sophisticated analyses that can draw connections between different pieces of information.
 
 For example, in the arts sector, an ontology might be used to define standard terms for different types of performances, such as concerts, cabarets or immersive experiences. This would enable data to be collected and organized in a consistent way across different venues and organizations, making it easier to compare and analyze trends in audience attendance, ticket sales, or other metrics. Additionally, ontologies can be used to represent relationships between different types of data, such as the relationships between performers, directors, and productions.
 
-Overall, structuring data through formal representational frameworks such as ontologies can provide a more comprehensive and sophisticated approach to data collection and analysis, enabling greater insights and opportunities for innovation within the arts sector.
+Overall, structuring data through formal representational frameworks can provide a more comprehensive and sophisticated approach to data collection and analysis, enabling greater insights and opportunities for innovation within the arts sector.
 
 ## Why is structured information necessary? Can't language models just use the text from my website, without structuring it?
 
-While unstructured text information can still be useful in some cases, structured information is often necessary because it allows for more efficient processing, analysis, and storage of information.
+While unstructured text information (E.g. the text on a website) can still be useful in some cases, structured information is often necessary because it allows for more efficient processing, analysis, and storage of information.
 
 For example, in the case of recommending performing arts events to audiences, structured information can help to simplify the process by organizing information into specific categories, such as show name, type of performance, location, and date. This makes it easier to compare different events and recommend events that are most relevant to the audience based on their interests and preferences.
 
-Unstructured text information, on the other hand, can be more difficult to process and analyze, as it may contain irrelevant information, inconsistent formatting, or be difficult to categorize. This can make it more challenging for computational tools to use text-based information to make accurate and relevant recommendations to audiences.
+Unstructured text information, on the other hand, can be more difficult to process and analyze, as it may contain irrelevant information, inconsistent formatting, or be difficult to categorize. Just imagine trying to share the door time for a show without any standardization. The time say 7:00pm - but what timezone is it in. By standardizing the time format it becomes possible for computational tools to use the information to make accurate and relevant recommendations to audiences.
 
 In summary, structured information is often necessary because it allows for more efficient processing, analysis, and storage of information. 
 
@@ -115,11 +115,11 @@ In summary, structured information is often necessary because it allows for more
 
 The best representational frameworks to use for structuring event information are those that are supported by search engines and other applications. The most widely used framework for representing event information is Schema.org, which provides a set of types and properties for describing events, venues, performers, and related information.
 
-Schema.org is supported by all major search engines, including Google, Bing, Yahoo, and Yandex, as well as by other applications and services that rely on structured data. This means that by using Schema.org markup to structure event information, organizations can improve the visibility and discoverability of their events across multiple platforms.
+Schema.org is supported by major search engines, including Bing, Google, Yahoo, and Yandex, as well as by other applications and services that rely on structured data. This means that by using Schema.org markup to structure your event information, you can improve the visibility and discoverability of your events across multiple platforms.
 
 In addition to Schema.org, there are many other frameworks which can be used, such as RDFa and microdata, to structure event information. However, these frameworks are less common and may not be supported by all applications and services. 
 
-Additional framework that need to be considered include: 
+Here is a list of additional frameworks for consideration:
  
 *     EDMO: [http://www.edmo.eu/](http://www.edmo.eu/)
 *     CIDOC-CRM: [http://www.cidoc-crm.org/](http://www.cidoc-crm.org/)
@@ -130,7 +130,7 @@ Additional framework that need to be considered include:
 *     DCMI: [https://dublincore.org/](https://dublincore.org/)
 *     VRA Core: [https://www.loc.gov/standards/vracore/](https://www.loc.gov/standards/vracore/)
 
-Overall, Schema.org is currently the best option for structuring event information for the purposes of user discoverability, as it is widely supported, easy to implement, and offers a comprehensive set of types and properties that cover many aspects of event information. For this reason, we'll be focusing on this framework within this handbook, in addition to the new proposed framework, MiLOPA.
+Overall, Schema.org is currently the best option for structuring event information for the purposes of user discoverability, as it is widely supported, easy to implement, and offers a comprehensive set of types and properties that cover many aspects of event information. For this reason, we'll be focusing on this framework within this handbook, in addition to discussing our newly developed framework, MiLOPA.
 
 ## Key challenges and limitations of current frameworks
 
@@ -155,7 +155,7 @@ Granularity of performance information: Schema.org provides a way to represent b
 5. Ticketing and pricing information: 
 While Schema.org provides some basic properties for representing ticketing and pricing information, there is a need for more specific and detailed properties for representing different ticket types, pricing tiers, and discounts.
 
-6. Collaborators and contributors: 
+6. Collaborators and contributor roles: 
 Performing arts productions often involve a range of collaborators and contributors, such as composers, directors, designers, and technicians. Schema.org currently does not have a way to represent these types of collaborators and their roles in a production.
 
 7. Representing complex relationships: 
