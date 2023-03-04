@@ -1,26 +1,27 @@
-# Beyond Words: Harnessing the Power of GPT-3 to Revolutionize Information Representation in the Performing Arts
+An open source handbook for the performing arts.
 
-February 28, 2023
+March 3, 2023
 
-# I. Introduction
-## Purpose and scope of the handbook
+This document was edited using the assistance of GPT-3
 
-The goal of this Open Source Handbook is to demonstrate to the performing art sector the types of information that software applications are looking to consume and to examine how organizations can improve sharing this information in digital environments through adoption of representational frameworks.
+# I. Intro
+## Purpose and Scope
 
-In the digital age, the performing arts industry faces an increasing demand to present their offerings in a way that is easily discoverable and understandable to a wide audience. This includes optimizing content for different technologies such as search engines, recommender systems, and computational AI tools that use language models. However, this can be a complex task for arts organizations that may not have the necessary resources or expertise to create and share information effectively.
+The goal of this document is to explore what information software applications are looking to consume about the performing arts industry and to examine how arts organizations might improve sharing this information in digital environments through adoption of information representation frameworks. To do so, we'll explore one of the most popular frameworks out there, Schema.org, and look at some of the challenges and opportunities that it presents. We'll then present an overview of a new information representation framework called a Mid Level Ontology for the Performing Arts (MiLOPA) which has been developed by the PAIR-CG as a core for future work to build from.
 
-The purpose of this Open Source Handbook is to provide a guide to the types of information that search engines and recommenders are looking to consume, and to offer practical advice on how performing arts organizations can improve their sharing of this information in digital environments. By doing so, the handbook aims to enable organizations to be more discoverable and to reach a broader audience in a digital context.
+The performing arts industry is facing an increasing demand to present their offerings in a way that is easily discoverable and understandable to audiences. We see this as audiences are increasingly moving to find work online (on social media) and to buy tickets digitally (using ticketing software). In order to make information shared in digital environment more useful, it needs to be optimized for different technologies such as search engines, recommender systems, and computational AI tools that use language models. However, this can be a challenging task for many artists and arts organizations that may not have the necessary resources or know-how to create and share structured information effectively.
 
-This handbook is intended to be a resource for any performing arts organization or entity, regardless of size or location. It is open source, meaning that it is freely available for anyone to use, reproduce, or adapt for their own needs. We hope that this handbook will be a valuable tool for organizations looking to improve their digital presence.
+In this guidebook, we'll provide an overview of the types of information that search engines and recommenders are looking to consume, and to offer practical advice on how performing arts organizations can improve both creating and sharing this 'structured' information within digital environments. By doing so, the handbook aims to be a starting place for organizations to learn more about how to adopt tools and techniques for improving their discoverability in a digital context.
+
+This handbook is intended to be a resource for any stakeholder in the performing arts, regardless of size or location. It is open source, meaning that it is freely available for anyone to use, reproduce, or adapt for their own needs. We hope that this handbook will be a valuable tool for you, and encourage you to send any thoughts or feedback to the authors. We also welcome you to join the [PAIR-CG](https://www.w3.org/community/pair-cg/), which is an open and public group through the W3C.
 
 # II. Background and Context
 
 ## What is Structured Data and Metadata?
-Some of the most important strategies performing arts organizations can take to improve discoverability in digital environments include using structured data and metadata. 
 
-Structured data is a way of organizing and providing additional information about a web page or document in a standardized format that can be easily understood by machines. It is used to help search engines and other applications such as computational AI tools such as GPT-3, BERT and RoBERTa to understand the content and context of a web page or document, and to extract relevant information from it. 
+Structured data is a way of organizing and providing additional information about a web page or document in a standardized format that can be easily understood by machines. It's one of the most important strategies performing arts organizations can take to improve discoverability in digital environments. This is because it can be used to help search engines and other applications such as computational AI tools (think GPT-3, BERT and RoBERTa) to understand the content and context of a web page or document, and to extract relevant information from it. 
 
-Structured data is often added to a web page using a specific set of coding standards, such as Schema.org, a collaborative effort by major search engines to create a standard vocabulary for structured data. This coding standard defines a set of properties and types that can be used to describe various types of information, such as events, products, reviews, and more.
+Structured data can be added to a web page using an information representation framework such as Schema.org, a collaborative effort by major search engines to create a standard vocabulary for structured data. This framework defines a set of properties and types that can be used to describe various types of information including events and reviews.
 
 By adding structured data to a web page, search engines can more easily identify and categorize the content, which can improve its visibility and discoverability in search results. 
 
