@@ -185,6 +185,7 @@ MiLOPA is an open, community-driven framework, which means that it is being deve
 Overall, the development of MiLOPA is motivated by the need to improve the management and accessibility of performing arts content, and to ensure that it can be effectively shared and preserved for future generations. By providing a standardized and comprehensive framework for representing performing arts information, MiLOPA has the potential to drive innovation and collaboration in the performing arts industry, and to enhance the experience of audiences worldwide.
 
 # Overview of MiLOPA
+
 The Mid-Level Ontology for the Performing Arts (MiLOPA) was developed by the PAIR-CG. MiLOPA’s contribution is providing clear, formal definitions for complex concepts and properties. The representational framework is made available using the formal structuring mechanisms of the Ontology Web Language (OWL), which provides an appropriate, Web-compatible approach.
 
 We will sometimes refer to MILOPA as a language for describing performing arts knowledge, reflecting the fact that it provides a standard vocabulary that can be used (together with the other aspects of the OWL) to create descriptions.
@@ -226,7 +227,7 @@ The technical MiLOPA framework is available for use here: [URL PENDING]
 
 # IV. Implementation and Adoption
 
-Practical considerations for implementing the new framework.
+Practical considerations for implementing the framework.
 
 MiLOPA is not yet widely adopted. This presents a few limitations including:
 
@@ -245,6 +246,8 @@ We hope you found this Open Source Handbook a valuable starting place to explore
 As the digital landscape continues to evolve, it is essential for performing arts organizations to stay up to date with emerging technologies and best practices in order to remain competitive and effectively engage with their audiences. 
 
 We invite more arts organizations and artists to get involved with these efforts, to ask questions and to challenge the possibilities of information sharing and reuse in the domain.
+
+# Case Studies
 
 # VI. Contributors
 
